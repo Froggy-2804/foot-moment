@@ -1,0 +1,12 @@
+siglip2:
+  repo_id: google/siglip2-base-patch16-256
+  revision: "3f9f96cb90da5dbc758b01813f2f6f1aee24c1ab"
+  device: auto  # auto, cpu, or cuda
+  batch_size: 8  # offline image indexing only
+
+bm25:
+  k1: 1.2  # term-frequency saturation (0 disables frequency differences)
+  b: 0.75  # caption-length normalization, from 0 to 1
+
+fusion:
+  rank_offset: 10  # smaller values favor the very top ranks

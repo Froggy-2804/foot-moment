@@ -1,0 +1,3 @@
+{
+  "Q07:cross_modal:F076:F075": "Cả hai ảnh có động tác xịt bọt trắng, nhưng F076 là cận cảnh xịt cạnh quả bóng và không thấy hàng rào. F075 mới cho thấy trọng tài xịt sát chân ba cầu thủ đứng cạnh nhau. Kết quả phù hợp với khả năng SigLIP 2 bắt được động tác xịt nhưng bỏ sót vị trí của vạch so với hàng rào."
+}

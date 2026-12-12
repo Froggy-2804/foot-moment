@@ -1,0 +1,12 @@
+[
+  {"id":"Q01","query":"Cristiano Ronaldo","relevant_ids":["F081"],"criteria":"Chỉ tính ảnh có Cristiano Ronaldo; danh tính của F081 được ghi trong nguồn ảnh."},
+  {"id":"Q02","query":"A player in a white shirt leans back in midair and lifts a leg high above his head for a bicycle kick.","relevant_ids":["F006","F007"],"criteria":"Cầu thủ mặc áo trắng thực hiện động tác móc bóng trên không, một chân đưa cao quá đầu."},
+  {"id":"Q03","query":"A referee in a yellow shirt holds up a red card in front of a player in a blue shirt.","relevant_ids":["F022"],"criteria":"Vàng là màu áo trọng tài, đỏ là màu thẻ, và xanh dương là màu áo cầu thủ."},
+  {"id":"Q04","query":"The number 8 in a white shirt takes a corner kick; players in blue shirts wait for the ball in front of goal.","relevant_ids":["F054"],"criteria":"Người đá phạt góc mặc áo trắng số 8; cầu thủ áo xanh dương xuất hiện trước khung thành."},
+  {"id":"Q05","query":"A substitute waits to come on beside an electronic substitution board with red and green numbers.","relevant_ids":["F055","F056"],"criteria":"Cầu thủ ở sát bảng thay người được giơ lên; cả số đỏ và số xanh lá đều nhìn thấy."},
+  {"id":"Q06","query":"A player in a blue kit leans back to receive the ball with his chest.","relevant_ids":["F058"],"criteria":"Cầu thủ mặc bộ đồ xanh dương, bóng được đón ở tầm ngực chứ không phải bằng đầu."},
+  {"id":"Q07","query":"A referee bends down to spray white foam right in front of the feet of the players forming a defensive wall.","relevant_ids":["F075"],"criteria":"Thấy trọng tài xịt vạch bọt và nhiều cầu thủ đứng sát nhau ngay sau vạch, không chỉ thấy bóng và bình xịt."},
+  {"id":"Q08","query":"Touchline official brandishing checkered pennant.","relevant_ids":["F071","F072"],"criteria":"Trợ lý trọng tài cầm cờ ca-rô và giơ cờ ra hiệu; chấp nhận cả hai góc chụp."},
+  {"id":"Q09","query":"Fans spread a red tifo showing a figure in a hat across the middle of the stand.","relevant_ids":["F080"],"criteria":"Tifo đỏ chiếm phần lớn khán đài; có hình một nhân vật đội mũ ở giữa."},
+  {"id":"Q10","query":"Aston Villa goalkeeper Brad Guzan takes a goal kick.","relevant_ids":["F061"],"criteria":"Thủ môn Brad Guzan phát bóng lên theo nguồn ảnh. F062 cùng động tác nhưng là Tim Howard."}
+]

@@ -1,0 +1,1747 @@
+{
+  "input_sha256": "2f20a817c3ad34bc39e0433c0eeabfe58d278241c401d5a2e27dcd3f91e43155",
+  "generated_at": "2026-12-12T16:07:36.102604+00:00",
+  "device": "cpu",
+  "model": "google/siglip2-base-patch16-256",
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 5,
+  "trials": 3,
+  "image_count": 50,
+  "summary": [
+    {
+      "method": "cross_modal",
+      "hits": 9,
+      "hit_at_5": 0.9,
+      "precision_at_5": 0.22000000000000003,
+      "recall_at_5": 0.85,
+      "mrr": 0.7111904761904762,
+      "mean_ms": 640.3793666681546,
+      "median_ms": 363.9162499966915,
+      "p95_ms": 3190.699200000381
+    },
+    {
+      "method": "keyword",
+      "hits": 2,
+      "hit_at_5": 0.2,
+      "precision_at_5": 0.04,
+      "recall_at_5": 0.15,
+      "mrr": 0.09482990666984356,
+      "mean_ms": 0.18360666678442308,
+      "median_ms": 0.20190000213915482,
+      "p95_ms": 0.3623000084189698
+    },
+    {
+      "method": "dense",
+      "hits": 5,
+      "hit_at_5": 0.5,
+      "precision_at_5": 0.1,
+      "recall_at_5": 0.4,
+      "mrr": 0.36445596518177165,
+      "mean_ms": 47.10860666721904,
+      "median_ms": 32.08489999815356,
+      "p95_ms": 95.42399999918416
+    },
+    {
+      "method": "cross_dense",
+      "hits": 10,
+      "hit_at_5": 1.0,
+      "precision_at_5": 0.22000000000000003,
+      "recall_at_5": 0.9,
+      "mrr": 0.6583333333333333,
+      "mean_ms": 619.0018966667898,
+      "median_ms": 402.8777500061551,
+      "p95_ms": 2203.1238000054145
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "Cristiano Ronaldo",
+      "criteria": "Chỉ tính ảnh có Cristiano Ronaldo; danh tính của F081 được ghi trong nguồn ảnh.",
+      "relevant_ids": [
+        "F081"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.02857142857142857,
+          "latency_ms": 150.9619999997085,
+          "latency_samples_ms": [
+            150.9619999997085,
+            152.2119000001112,
+            131.59129999985453
+          ],
+          "results": [
+            {
+              "image_id": "F012",
+              "score": 0.07412422448396683
+            },
+            {
+              "image_id": "F037",
+              "score": 0.07237043976783752
+            },
+            {
+              "image_id": "F031",
+              "score": 0.07212978601455688
+            },
+            {
+              "image_id": "F075",
+              "score": 0.06978314369916916
+            },
+            {
+              "image_id": "F027",
+              "score": 0.0652298629283905
+            }
+          ],
+          "relevant_ranks": {
+            "F081": 35
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 0.011000010999850929,
+          "latency_samples_ms": [
+            0.01759998849593103,
+            0.011000010999850929,
+            0.009099996532313526
+          ],
+          "results": [],
+          "relevant_ranks": {
+            "F081": null
+          },
+          "keyword_overlap": {
+            "F081": []
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 12.996399993426166,
+          "latency_samples_ms": [
+            11.957000009715557,
+            14.997200007201172,
+            12.996399993426166
+          ],
+          "results": [
+            {
+              "image_id": "F081",
+              "score": 0.4522452652454376
+            },
+            {
+              "image_id": "F006",
+              "score": 0.41150227189064026
+            },
+            {
+              "image_id": "F002",
+              "score": 0.40062248706817627
+            },
+            {
+              "image_id": "F053",
+              "score": 0.39625000953674316
+            },
+            {
+              "image_id": "F001",
+              "score": 0.38687217235565186
+            }
+          ],
+          "relevant_ranks": {
+            "F081": 1
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.25,
+          "latency_ms": 436.4635999954771,
+          "latency_samples_ms": [
+            436.24219999765046,
+            497.7119999966817,
+            436.4635999954771
+          ],
+          "results": [
+            {
+              "image_id": "F012",
+              "score": 0.13852813852813853
+            },
+            {
+              "image_id": "F037",
+              "score": 0.11666666666666667
+            },
+            {
+              "image_id": "F006",
+              "score": 0.11363636363636363
+            },
+            {
+              "image_id": "F081",
+              "score": 0.11313131313131314
+            },
+            {
+              "image_id": "F053",
+              "score": 0.11309523809523808
+            }
+          ],
+          "relevant_ranks": {
+            "F081": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "query": "A player in a white shirt leans back in midair and lifts a leg high above his head for a bicycle kick.",
+      "criteria": "Cầu thủ mặc áo trắng thực hiện động tác móc bóng trên không, một chân đưa cao quá đầu.",
+      "relevant_ids": [
+        "F006",
+        "F007"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 258.7080000084825,
+          "latency_samples_ms": [
+            258.7080000084825,
+            249.11050000810064,
+            294.4796999945538
+          ],
+          "results": [
+            {
+              "image_id": "F006",
+              "score": 0.1501101851463318
+            },
+            {
+              "image_id": "F057",
+              "score": 0.14345216751098633
+            },
+            {
+              "image_id": "F007",
+              "score": 0.135293647646904
+            },
+            {
+              "image_id": "F065",
+              "score": 0.1303078532218933
+            },
+            {
+              "image_id": "F054",
+              "score": 0.12634781002998352
+            }
+          ],
+          "relevant_ranks": {
+            "F006": 1,
+            "F007": 3
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.043478260869565216,
+          "latency_ms": 0.2569999924162403,
+          "latency_samples_ms": [
+            0.2569999924162403,
+            0.225499999942258,
+            0.26089999300893396
+          ],
+          "results": [
+            {
+              "image_id": "F057",
+              "score": 10.808848927213358
+            },
+            {
+              "image_id": "F027",
+              "score": 6.48307954902916
+            },
+            {
+              "image_id": "F046",
+              "score": 6.204448902608814
+            },
+            {
+              "image_id": "F058",
+              "score": 5.960455990360384
+            },
+            {
+              "image_id": "F001",
+              "score": 5.61507000277373
+            }
+          ],
+          "relevant_ranks": {
+            "F006": 23,
+            "F007": 31
+          },
+          "keyword_overlap": {
+            "F057": [
+              "a",
+              "a white",
+              "in",
+              "in a",
+              "white"
+            ],
+            "F006": [
+              "a",
+              "player"
+            ],
+            "F007": [
+              "a"
+            ]
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.06666666666666667,
+          "latency_ms": 59.411399997770786,
+          "latency_samples_ms": [
+            43.46879999502562,
+            59.951000002911314,
+            59.411399997770786
+          ],
+          "results": [
+            {
+              "image_id": "F061",
+              "score": 0.4856019914150238
+            },
+            {
+              "image_id": "F062",
+              "score": 0.4856019914150238
+            },
+            {
+              "image_id": "F002",
+              "score": 0.4808628559112549
+            },
+            {
+              "image_id": "F037",
+              "score": 0.46444258093833923
+            },
+            {
+              "image_id": "F012",
+              "score": 0.45614203810691833
+            }
+          ],
+          "relevant_ranks": {
+            "F006": 15,
+            "F007": 39
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 344.30919999431353,
+          "latency_samples_ms": [
+            457.12010000715964,
+            343.1410000048345,
+            344.30919999431353
+          ],
+          "results": [
+            {
+              "image_id": "F057",
+              "score": 0.1388888888888889
+            },
+            {
+              "image_id": "F006",
+              "score": 0.13090909090909092
+            },
+            {
+              "image_id": "F037",
+              "score": 0.12406015037593984
+            },
+            {
+              "image_id": "F062",
+              "score": 0.12179487179487179
+            },
+            {
+              "image_id": "F061",
+              "score": 0.12121212121212122
+            }
+          ],
+          "relevant_ranks": {
+            "F006": 2,
+            "F007": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "query": "A referee in a yellow shirt holds up a red card in front of a player in a blue shirt.",
+      "criteria": "Vàng là màu áo trọng tài, đỏ là màu thẻ, và xanh dương là màu áo cầu thủ.",
+      "relevant_ids": [
+        "F022"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 371.5766000095755,
+          "latency_samples_ms": [
+            371.5766000095755,
+            381.25759999093134,
+            363.6075999966124
+          ],
+          "results": [
+            {
+              "image_id": "F022",
+              "score": 0.21209193766117096
+            },
+            {
+              "image_id": "F051",
+              "score": 0.19192282855510712
+            },
+            {
+              "image_id": "F021",
+              "score": 0.16326546669006348
+            },
+            {
+              "image_id": "F071",
+              "score": 0.15565745532512665
+            },
+            {
+              "image_id": "F052",
+              "score": 0.14948801696300507
+            }
+          ],
+          "relevant_ranks": {
+            "F022": 1
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.047619047619047616,
+          "latency_ms": 0.21440000273287296,
+          "latency_samples_ms": [
+            0.25409999943803996,
+            0.21440000273287296,
+            0.19350000366102904
+          ],
+          "results": [
+            {
+              "image_id": "F052",
+              "score": 19.676126462280145
+            },
+            {
+              "image_id": "F002",
+              "score": 12.608031879329726
+            },
+            {
+              "image_id": "F061",
+              "score": 12.109277023882251
+            },
+            {
+              "image_id": "F062",
+              "score": 12.109277023882251
+            },
+            {
+              "image_id": "F072",
+              "score": 11.997692576311323
+            }
+          ],
+          "relevant_ranks": {
+            "F022": 21
+          },
+          "keyword_overlap": {
+            "F052": [
+              "a",
+              "a player",
+              "a referee",
+              "a yellow",
+              "card",
+              "player",
+              "referee",
+              "yellow"
+            ],
+            "F022": [
+              "referee"
+            ]
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.14285714285714285,
+          "latency_ms": 30.757200001971796,
+          "latency_samples_ms": [
+            42.19399999419693,
+            29.557000001659617,
+            30.757200001971796
+          ],
+          "results": [
+            {
+              "image_id": "F052",
+              "score": 0.8269422650337219
+            },
+            {
+              "image_id": "F075",
+              "score": 0.6427775621414185
+            },
+            {
+              "image_id": "F028",
+              "score": 0.6348552107810974
+            },
+            {
+              "image_id": "F051",
+              "score": 0.6155014038085938
+            },
+            {
+              "image_id": "F071",
+              "score": 0.5184614658355713
+            }
+          ],
+          "relevant_ranks": {
+            "F022": 7
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 466.00580000085756,
+          "latency_samples_ms": [
+            431.1777999973856,
+            466.00580000085756,
+            480.7978000026196
+          ],
+          "results": [
+            {
+              "image_id": "F052",
+              "score": 0.1575757575757576
+            },
+            {
+              "image_id": "F051",
+              "score": 0.15476190476190477
+            },
+            {
+              "image_id": "F022",
+              "score": 0.1497326203208556
+            },
+            {
+              "image_id": "F021",
+              "score": 0.13942307692307693
+            },
+            {
+              "image_id": "F028",
+              "score": 0.13942307692307693
+            }
+          ],
+          "relevant_ranks": {
+            "F022": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "query": "The number 8 in a white shirt takes a corner kick; players in blue shirts wait for the ball in front of goal.",
+      "criteria": "Người đá phạt góc mặc áo trắng số 8; cầu thủ áo xanh dương xuất hiện trước khung thành.",
+      "relevant_ids": [
+        "F054"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 445.0817000033567,
+          "latency_samples_ms": [
+            445.0817000033567,
+            396.03610000631306,
+            704.0907000045991
+          ],
+          "results": [
+            {
+              "image_id": "F054",
+              "score": 0.1824793964624405
+            },
+            {
+              "image_id": "F068",
+              "score": 0.15961973369121552
+            },
+            {
+              "image_id": "F031",
+              "score": 0.15885308384895325
+            },
+            {
+              "image_id": "F032",
+              "score": 0.149625763297081
+            },
+            {
+              "image_id": "F037",
+              "score": 0.1445842832326889
+            }
+          ],
+          "relevant_ranks": {
+            "F054": 1
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.02702702702702703,
+          "latency_ms": 0.3623000084189698,
+          "latency_samples_ms": [
+            0.39260000630747527,
+            0.3623000084189698,
+            0.304599991068244
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 18.283563108977972
+            },
+            {
+              "image_id": "F061",
+              "score": 15.330230697573793
+            },
+            {
+              "image_id": "F062",
+              "score": 15.330230697573793
+            },
+            {
+              "image_id": "F001",
+              "score": 13.255670441347615
+            },
+            {
+              "image_id": "F057",
+              "score": 12.063264237420288
+            }
+          ],
+          "relevant_ranks": {
+            "F054": 37
+          },
+          "keyword_overlap": {
+            "F002": [
+              "a",
+              "ball",
+              "ball in",
+              "front",
+              "front of",
+              "goal",
+              "in",
+              "in front",
+              "of",
+              "the",
+              "the ball"
+            ],
+            "F054": [
+              "a",
+              "of"
+            ]
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.03225806451612903,
+          "latency_ms": 31.503499994869344,
+          "latency_samples_ms": [
+            25.404699990758672,
+            31.503499994869344,
+            39.0800000022864
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 0.545539379119873
+            },
+            {
+              "image_id": "F061",
+              "score": 0.4911729693412781
+            },
+            {
+              "image_id": "F062",
+              "score": 0.4911729693412781
+            },
+            {
+              "image_id": "F006",
+              "score": 0.45410770177841187
+            },
+            {
+              "image_id": "F036",
+              "score": 0.44360294938087463
+            }
+          ],
+          "relevant_ranks": {
+            "F054": 31
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 273.8085000019055,
+          "latency_samples_ms": [
+            219.9479999981122,
+            277.41040001274087,
+            273.8085000019055
+          ],
+          "results": [
+            {
+              "image_id": "F061",
+              "score": 0.12333333333333332
+            },
+            {
+              "image_id": "F054",
+              "score": 0.11529933481152993
+            },
+            {
+              "image_id": "F002",
+              "score": 0.11218568665377177
+            },
+            {
+              "image_id": "F006",
+              "score": 0.10846560846560846
+            },
+            {
+              "image_id": "F031",
+              "score": 0.1054945054945055
+            }
+          ],
+          "relevant_ranks": {
+            "F054": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "query": "A substitute waits to come on beside an electronic substitution board with red and green numbers.",
+      "criteria": "Cầu thủ ở sát bảng thay người được giơ lên; cả số đỏ và số xanh lá đều nhìn thấy.",
+      "relevant_ids": [
+        "F055",
+        "F056"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 152.1742000040831,
+          "latency_samples_ms": [
+            192.43400001141708,
+            146.93309999711346,
+            152.1742000040831
+          ],
+          "results": [
+            {
+              "image_id": "F056",
+              "score": 0.1965201199054718
+            },
+            {
+              "image_id": "F027",
+              "score": 0.17207755148410797
+            },
+            {
+              "image_id": "F055",
+              "score": 0.14882853627204895
+            },
+            {
+              "image_id": "F028",
+              "score": 0.1296832263469696
+            },
+            {
+              "image_id": "F071",
+              "score": 0.1294524371623993
+            }
+          ],
+          "relevant_ranks": {
+            "F055": 3,
+            "F056": 1
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 0.22190000163391232,
+          "latency_samples_ms": [
+            0.22190000163391232,
+            0.22190000163391232,
+            0.17490000755060464
+          ],
+          "results": [
+            {
+              "image_id": "F046",
+              "score": 8.626869279750327
+            },
+            {
+              "image_id": "F058",
+              "score": 4.74025020161006
+            },
+            {
+              "image_id": "F055",
+              "score": 3.7674600245923506
+            },
+            {
+              "image_id": "F080",
+              "score": 3.664152213135894
+            },
+            {
+              "image_id": "F074",
+              "score": 3.341803815263065
+            }
+          ],
+          "relevant_ranks": {
+            "F055": 3,
+            "F056": 45
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 16.276700000162236,
+          "latency_samples_ms": [
+            16.080200002761558,
+            16.276700000162236,
+            18.226900006993674
+          ],
+          "results": [
+            {
+              "image_id": "F055",
+              "score": 0.16026785969734192
+            },
+            {
+              "image_id": "F051",
+              "score": 0.1574203222990036
+            },
+            {
+              "image_id": "F046",
+              "score": 0.12927453219890594
+            },
+            {
+              "image_id": "F021",
+              "score": 0.1239476278424263
+            },
+            {
+              "image_id": "F022",
+              "score": 0.1239476278424263
+            }
+          ],
+          "relevant_ranks": {
+            "F055": 1,
+            "F056": 23
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.4,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 178.68529999395832,
+          "latency_samples_ms": [
+            201.1921999946935,
+            178.68529999395832,
+            171.22060000838246
+          ],
+          "results": [
+            {
+              "image_id": "F055",
+              "score": 0.16783216783216784
+            },
+            {
+              "image_id": "F051",
+              "score": 0.14215686274509803
+            },
+            {
+              "image_id": "F028",
+              "score": 0.13392857142857142
+            },
+            {
+              "image_id": "F027",
+              "score": 0.13333333333333333
+            },
+            {
+              "image_id": "F056",
+              "score": 0.12121212121212122
+            }
+          ],
+          "relevant_ranks": {
+            "F055": 1,
+            "F056": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "query": "A player in a blue kit leans back to receive the ball with his chest.",
+      "criteria": "Cầu thủ mặc bộ đồ xanh dương, bóng được đón ở tầm ngực chứ không phải bằng đầu.",
+      "relevant_ids": [
+        "F058"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 325.0809000019217,
+          "latency_samples_ms": [
+            325.0809000019217,
+            364.22489999677055,
+            311.7657999973744
+          ],
+          "results": [
+            {
+              "image_id": "F050",
+              "score": 0.1578373908996582
+            },
+            {
+              "image_id": "F058",
+              "score": 0.14995740354061127
+            },
+            {
+              "image_id": "F054",
+              "score": 0.1401289701461792
+            },
+            {
+              "image_id": "F057",
+              "score": 0.12327590584754944
+            },
+            {
+              "image_id": "F011",
+              "score": 0.12257678806781769
+            }
+          ],
+          "relevant_ranks": {
+            "F058": 2
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 0.2032000047620386,
+          "latency_samples_ms": [
+            0.2158999996026978,
+            0.2032000047620386,
+            0.20059999951627105
+          ],
+          "results": [
+            {
+              "image_id": "F006",
+              "score": 8.478175558445635
+            },
+            {
+              "image_id": "F012",
+              "score": 8.478175558445635
+            },
+            {
+              "image_id": "F058",
+              "score": 8.30785872237108
+            },
+            {
+              "image_id": "F052",
+              "score": 7.412679822566169
+            },
+            {
+              "image_id": "F002",
+              "score": 6.793969400176705
+            }
+          ],
+          "relevant_ranks": {
+            "F058": 3
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.125,
+          "latency_ms": 27.379700011806563,
+          "latency_samples_ms": [
+            32.666300001437776,
+            27.085499998065643,
+            27.379700011806563
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 0.5092405676841736
+            },
+            {
+              "image_id": "F053",
+              "score": 0.5037493705749512
+            },
+            {
+              "image_id": "F012",
+              "score": 0.4843091666698456
+            },
+            {
+              "image_id": "F055",
+              "score": 0.4635983109474182
+            },
+            {
+              "image_id": "F046",
+              "score": 0.4600639045238495
+            }
+          ],
+          "relevant_ranks": {
+            "F058": 8
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 229.31969999626745,
+          "latency_samples_ms": [
+            282.20479999436066,
+            222.63629999361,
+            229.31969999626745
+          ],
+          "results": [
+            {
+              "image_id": "F050",
+              "score": 0.1534090909090909
+            },
+            {
+              "image_id": "F058",
+              "score": 0.1388888888888889
+            },
+            {
+              "image_id": "F002",
+              "score": 0.12316715542521994
+            },
+            {
+              "image_id": "F012",
+              "score": 0.12237762237762238
+            },
+            {
+              "image_id": "F053",
+              "score": 0.1111111111111111
+            }
+          ],
+          "relevant_ranks": {
+            "F058": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "query": "A referee bends down to spray white foam right in front of the feet of the players forming a defensive wall.",
+      "criteria": "Thấy trọng tài xịt vạch bọt và nhiều cầu thủ đứng sát nhau ngay sau vạch, không chỉ thấy bóng và bình xịt.",
+      "relevant_ids": [
+        "F075"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 277.87600000738166,
+          "latency_samples_ms": [
+            195.131800006493,
+            277.87600000738166,
+            523.352000003797
+          ],
+          "results": [
+            {
+              "image_id": "F076",
+              "score": 0.2016119360923767
+            },
+            {
+              "image_id": "F073",
+              "score": 0.15834535658359528
+            },
+            {
+              "image_id": "F075",
+              "score": 0.15675514936447144
+            },
+            {
+              "image_id": "F069",
+              "score": 0.1402280032634735
+            },
+            {
+              "image_id": "F027",
+              "score": 0.13727311789989471
+            }
+          ],
+          "relevant_ranks": {
+            "F075": 3
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.1,
+          "latency_ms": 0.15069999790284783,
+          "latency_samples_ms": [
+            0.16239999968092889,
+            0.1478000049246475,
+            0.15069999790284783
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 10.469321628083327
+            },
+            {
+              "image_id": "F061",
+              "score": 10.055653821796922
+            },
+            {
+              "image_id": "F062",
+              "score": 10.055653821796922
+            },
+            {
+              "image_id": "F072",
+              "score": 9.943011607599068
+            },
+            {
+              "image_id": "F069",
+              "score": 7.5790098550503195
+            }
+          ],
+          "relevant_ranks": {
+            "F075": 10
+          },
+          "keyword_overlap": {
+            "F002": [
+              "a",
+              "front",
+              "front of",
+              "in",
+              "in front",
+              "of",
+              "the"
+            ],
+            "F075": [
+              "a",
+              "a referee",
+              "referee"
+            ]
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 21.571399993263185,
+          "latency_samples_ms": [
+            21.563700007391162,
+            21.571399993263185,
+            26.47650000290014
+          ],
+          "results": [
+            {
+              "image_id": "F028",
+              "score": 0.6017036437988281
+            },
+            {
+              "image_id": "F075",
+              "score": 0.5594078302383423
+            },
+            {
+              "image_id": "F052",
+              "score": 0.5440456867218018
+            },
+            {
+              "image_id": "F051",
+              "score": 0.484869122505188
+            },
+            {
+              "image_id": "F071",
+              "score": 0.4517645239830017
+            }
+          ],
+          "relevant_ranks": {
+            "F075": 2
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 392.58269999118056,
+          "latency_samples_ms": [
+            392.58269999118056,
+            397.13500000652857,
+            312.2274999914225
+          ],
+          "results": [
+            {
+              "image_id": "F075",
+              "score": 0.16025641025641024
+            },
+            {
+              "image_id": "F073",
+              "score": 0.14583333333333331
+            },
+            {
+              "image_id": "F028",
+              "score": 0.14354066985645933
+            },
+            {
+              "image_id": "F052",
+              "score": 0.12692307692307692
+            },
+            {
+              "image_id": "F069",
+              "score": 0.11490683229813664
+            }
+          ],
+          "relevant_ranks": {
+            "F075": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "query": "Touchline official brandishing checkered pennant.",
+      "criteria": "Trợ lý trọng tài cầm cờ ca-rô và giơ cờ ra hiệu; chấp nhận cả hai góc chụp.",
+      "relevant_ids": [
+        "F071",
+        "F072"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 379.69349999912083,
+          "latency_samples_ms": [
+            296.70269999769516,
+            513.6894000024768,
+            379.69349999912083
+          ],
+          "results": [
+            {
+              "image_id": "F072",
+              "score": 0.1633201539516449
+            },
+            {
+              "image_id": "F079",
+              "score": 0.1066928505897522
+            },
+            {
+              "image_id": "F032",
+              "score": 0.10231435298919678
+            },
+            {
+              "image_id": "F078",
+              "score": 0.09940968453884125
+            },
+            {
+              "image_id": "F053",
+              "score": 0.09377674758434296
+            }
+          ],
+          "relevant_ranks": {
+            "F071": 7,
+            "F072": 1
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 0.025200002710334957,
+          "latency_samples_ms": [
+            0.02649999805726111,
+            0.025200002710334957,
+            0.02469999890308827
+          ],
+          "results": [],
+          "relevant_ranks": {
+            "F071": null,
+            "F072": null
+          },
+          "keyword_overlap": {
+            "F071": [],
+            "F072": []
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 32.90069999638945,
+          "latency_samples_ms": [
+            32.90069999638945,
+            32.82069999841042,
+            35.74490000028163
+          ],
+          "results": [
+            {
+              "image_id": "F080",
+              "score": 0.4017380177974701
+            },
+            {
+              "image_id": "F055",
+              "score": 0.377399206161499
+            },
+            {
+              "image_id": "F072",
+              "score": 0.31169718503952026
+            },
+            {
+              "image_id": "F075",
+              "score": 0.3091520071029663
+            },
+            {
+              "image_id": "F073",
+              "score": 0.29912498593330383
+            }
+          ],
+          "relevant_ranks": {
+            "F071": 17,
+            "F072": 3
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 408.62050000578165,
+          "latency_samples_ms": [
+            420.0622999924235,
+            408.62050000578165,
+            378.35240000276826
+          ],
+          "results": [
+            {
+              "image_id": "F072",
+              "score": 0.16783216783216784
+            },
+            {
+              "image_id": "F055",
+              "score": 0.14583333333333331
+            },
+            {
+              "image_id": "F080",
+              "score": 0.11868686868686869
+            },
+            {
+              "image_id": "F079",
+              "score": 0.11274509803921567
+            },
+            {
+              "image_id": "F053",
+              "score": 0.10238095238095238
+            }
+          ],
+          "relevant_ranks": {
+            "F071": 9,
+            "F072": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "query": "Fans spread a red tifo showing a figure in a hat across the middle of the stand.",
+      "criteria": "Tifo đỏ chiếm phần lớn khán đài; có hình một nhân vật đội mũ ở giữa.",
+      "relevant_ids": [
+        "F080"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 3190.699200000381,
+          "latency_samples_ms": [
+            919.971399998758,
+            3190.699200000381,
+            5727.806800001417
+          ],
+          "results": [
+            {
+              "image_id": "F080",
+              "score": 0.21555569767951965
+            },
+            {
+              "image_id": "F056",
+              "score": 0.13686707615852356
+            },
+            {
+              "image_id": "F027",
+              "score": 0.13227729499340057
+            },
+            {
+              "image_id": "F071",
+              "score": 0.12011221051216125
+            },
+            {
+              "image_id": "F079",
+              "score": 0.10839202255010605
+            }
+          ],
+          "relevant_ranks": {
+            "F080": 1
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.03225806451612903,
+          "latency_ms": 0.26849999267142266,
+          "latency_samples_ms": [
+            0.26849999267142266,
+            0.2865999995265156,
+            0.1942999952007085
+          ],
+          "results": [
+            {
+              "image_id": "F051",
+              "score": 7.050466754419774
+            },
+            {
+              "image_id": "F011",
+              "score": 4.942518045708287
+            },
+            {
+              "image_id": "F057",
+              "score": 4.619518949980844
+            },
+            {
+              "image_id": "F046",
+              "score": 4.396876351708259
+            },
+            {
+              "image_id": "F002",
+              "score": 3.505946888533217
+            }
+          ],
+          "relevant_ranks": {
+            "F080": 31
+          },
+          "keyword_overlap": {
+            "F051": [
+              "a",
+              "a red",
+              "in",
+              "red",
+              "the"
+            ],
+            "F080": [
+              "a",
+              "of"
+            ]
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 70.89420000556856,
+          "latency_samples_ms": [
+            330.96009999280795,
+            70.89420000556856,
+            69.50179999694228
+          ],
+          "results": [
+            {
+              "image_id": "F028",
+              "score": 0.4019315838813782
+            },
+            {
+              "image_id": "F051",
+              "score": 0.3838191628456116
+            },
+            {
+              "image_id": "F080",
+              "score": 0.3799901306629181
+            },
+            {
+              "image_id": "F079",
+              "score": 0.33032771944999695
+            },
+            {
+              "image_id": "F078",
+              "score": 0.3142145574092865
+            }
+          ],
+          "relevant_ranks": {
+            "F080": 3
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 2203.1238000054145,
+          "latency_samples_ms": [
+            2275.8311000070535,
+            1172.8091999975732,
+            2203.1238000054145
+          ],
+          "results": [
+            {
+              "image_id": "F080",
+              "score": 0.16783216783216784
+            },
+            {
+              "image_id": "F079",
+              "score": 0.1380952380952381
+            },
+            {
+              "image_id": "F051",
+              "score": 0.13095238095238093
+            },
+            {
+              "image_id": "F071",
+              "score": 0.12698412698412698
+            },
+            {
+              "image_id": "F028",
+              "score": 0.12424242424242424
+            }
+          ],
+          "relevant_ranks": {
+            "F080": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "query": "Aston Villa goalkeeper Brad Guzan takes a goal kick.",
+      "criteria": "Thủ môn Brad Guzan phát bóng lên theo nguồn ảnh. F062 cùng động tác nhưng là Tim Howard.",
+      "relevant_ids": [
+        "F061"
+      ],
+      "runs": [
+        {
+          "method": "cross_modal",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.25,
+          "latency_ms": 596.8689000001177,
+          "latency_samples_ms": [
+            596.8689000001177,
+            645.0932000007015,
+            553.1694999954198
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 0.16456106305122375
+            },
+            {
+              "image_id": "F037",
+              "score": 0.1630273312330246
+            },
+            {
+              "image_id": "F001",
+              "score": 0.15880465507507324
+            },
+            {
+              "image_id": "F061",
+              "score": 0.1497066169977188
+            },
+            {
+              "image_id": "F053",
+              "score": 0.148950457572937
+            }
+          ],
+          "relevant_ranks": {
+            "F061": 4
+          }
+        },
+        {
+          "method": "keyword",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.03125,
+          "latency_ms": 0.13380000018514693,
+          "latency_samples_ms": [
+            0.21690000721719116,
+            0.13380000018514693,
+            0.1297999988310039
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 5.935629991586327
+            },
+            {
+              "image_id": "F018",
+              "score": 3.9340248670466313
+            },
+            {
+              "image_id": "F036",
+              "score": 2.8496440676935126
+            },
+            {
+              "image_id": "F081",
+              "score": 2.7822246641744366
+            },
+            {
+              "image_id": "F041",
+              "score": 2.530844060042624
+            }
+          ],
+          "relevant_ranks": {
+            "F061": 32
+          },
+          "keyword_overlap": {
+            "F002": [
+              "a",
+              "a goal",
+              "goal"
+            ],
+            "F061": [
+              "a"
+            ]
+          }
+        },
+        {
+          "method": "dense",
+          "hit_at_5": 0,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "reciprocal_rank": 0.1111111111111111,
+          "latency_ms": 80.72280000487808,
+          "latency_samples_ms": [
+            55.68390000553336,
+            95.42399999918416,
+            80.72280000487808
+          ],
+          "results": [
+            {
+              "image_id": "F081",
+              "score": 0.4453030526638031
+            },
+            {
+              "image_id": "F018",
+              "score": 0.44427984952926636
+            },
+            {
+              "image_id": "F002",
+              "score": 0.4418061375617981
+            },
+            {
+              "image_id": "F066",
+              "score": 0.41725361347198486
+            },
+            {
+              "image_id": "F076",
+              "score": 0.39810752868652344
+            }
+          ],
+          "relevant_ranks": {
+            "F061": 9
+          }
+        },
+        {
+          "method": "cross_dense",
+          "hit_at_5": 1,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 1575.7608999992954,
+          "latency_samples_ms": [
+            968.8184000115143,
+            1575.7608999992954,
+            2115.3378000017256
+          ],
+          "results": [
+            {
+              "image_id": "F002",
+              "score": 0.16783216783216784
+            },
+            {
+              "image_id": "F061",
+              "score": 0.12406015037593984
+            },
+            {
+              "image_id": "F018",
+              "score": 0.11559139784946236
+            },
+            {
+              "image_id": "F001",
+              "score": 0.11538461538461539
+            },
+            {
+              "image_id": "F066",
+              "score": 0.11490683229813664
+            }
+          ],
+          "relevant_ranks": {
+            "F061": 2
+          }
+        }
+      ]
+    }
+  ]
+}

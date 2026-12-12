@@ -1,0 +1,1 @@
+"""Football image retrieval backend."""
